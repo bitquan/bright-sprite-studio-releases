@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a problem with Bright Sprite Studio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Application version
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating system
+      options:
+        - Windows x64
+        - macOS Apple Silicon
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: workspace
+    attributes:
+      label: Affected workspace
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or additional information
+      description: Do not include passwords, private artwork or sensitive information.
