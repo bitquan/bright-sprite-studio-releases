@@ -1,0 +1,2 @@
+7d82d729a92e98008e7eb918de469f6b832526144f00684fe3d3ac6f1f014f73  Bright-Sprite-Studio-Mac-ARM64.zip
+19f22caa00113b50b7db148f5a691a75a51a6c6cb73a79c5379af874960809d3  Bright-Sprite-Studio-Windows-x64.zip
