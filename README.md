@@ -5,7 +5,7 @@ characters, vehicles, worlds, interfaces and 3D assets.
 
 ## Public Beta
 
-The first public beta is currently being prepared. **Downloads are not available yet.**
+The limited `v1.0.0-beta.1` prerelease is available from [GitHub Releases](../../releases/tag/v1.0.0-beta.1). The improved Help Center and user guide are being prepared for beta.2.
 
 Supported platforms:
 - Windows x64
@@ -26,8 +26,9 @@ not the application's development source code.
 
 Verify downloads with `SHA256SUMS.txt` before launching. Automated native
 file-dialog tests use controlled fixtures; manual save/open testing remains
-required on each platform. See `BETA-LICENSE.md`, `THIRD-PARTY-NOTICES.md`,
-`SECURITY.md` and `KNOWN-ISSUES.md`.
+required on each platform. Read the [Beta User Guide](USER_GUIDE.md) for
+workspace tutorials and the equivalent offline Help Center. See
+`BETA-LICENSE.md`, `THIRD-PARTY-NOTICES.md`, `SECURITY.md` and `KNOWN-ISSUES.md`.
 
 ## Installation
 
