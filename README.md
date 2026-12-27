@@ -23,3 +23,19 @@ Supported platforms:
 Bright Sprite Studio is proprietary software.
 This repository contains public release information,
 not the application's development source code.
+
+Verify downloads with `SHA256SUMS.txt` before launching. Automated native
+file-dialog tests use controlled fixtures; manual save/open testing remains
+required on each platform. See `BETA-LICENSE.md`, `THIRD-PARTY-NOTICES.md`,
+`SECURITY.md` and `KNOWN-ISSUES.md`.
+
+## Installation
+
+Download the platform archive from GitHub Releases, unzip it and launch the
+application. Packages are unsigned; macOS and Windows may show a security
+warning. Supported platforms are macOS Apple Silicon (ARM64) and Windows x64.
+The internal application version is 0.1.0.
+
+The beta is offline-first. Keep native `.bmsproj` sources alongside exported
+artwork and back up important projects. See the beta license proposal,
+third-party notices, security guidance and known limitations in this checkout.

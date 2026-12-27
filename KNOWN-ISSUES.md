@@ -7,5 +7,8 @@
   not native vertex animation clips.
 - Automated file-dialog tests use controlled test fixtures.
 - Final manual acceptance is pending.
+- Native GLB export is static geometry/material data; vertex animation clips
+  are not exported natively.
+- Packages are unsigned and may trigger operating-system security warnings.
 
 Back up important projects when testing beta software.
