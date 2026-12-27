@@ -5,7 +5,7 @@ characters, vehicles, worlds, interfaces and 3D assets.
 
 ## Public Beta
 
-The first public beta is currently being prepared.
+The first public beta is currently being prepared. **Downloads are not available yet.**
 
 Supported platforms:
 - Windows x64
@@ -13,10 +13,11 @@ Supported platforms:
 
 ## Community
 
-- [Downloads](../../releases)
+- [Downloads](../../releases) — available after beta publication
 - [Report a bug](../../issues/new?template=bug-report.yml)
 - [Suggest a feature](../../issues/new?template=feature-request.yml)
-- [Development roadmap](ROADMAP.md)
+- [Public roadmap board](https://github.com/users/bitquan/projects/2)
+- [Roadmap summary](ROADMAP.md)
 - [Known limitations](KNOWN-ISSUES.md)
 
 Bright Sprite Studio is proprietary software.
