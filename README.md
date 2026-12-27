@@ -5,7 +5,7 @@ characters, vehicles, worlds, interfaces and 3D assets.
 
 ## Public Beta
 
-The limited `v1.0.0-beta.1` prerelease is available from [GitHub Releases](../../releases/tag/v1.0.0-beta.1). The improved Help Center and user guide are being prepared for beta.2.
+The recommended limited prerelease is [`v1.0.0-beta.2`](../../releases/tag/v1.0.0-beta.2). It includes the corrected searchable offline Help Center and step-by-step user guide. Beta.1 remains available for comparison.
 
 Supported platforms:
 - Windows x64
