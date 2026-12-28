@@ -1,28 +1,32 @@
-# Bright Sprite Studio v1.0.0-beta.2
+# Bright Sprite Studio — v1.0.0-beta.3
 
-## Help Center and documentation
+## What's new
 
-- Added a searchable offline Help Center with workspace sidebar navigation.
-- Added beginner-friendly numbered tutorials using actual application controls.
-- Added workflow screenshots, expected results, save/reopen/export guidance,
-  troubleshooting, known limitations, and Blender/Godot instructions.
-- Published the synchronized `USER_GUIDE.md` and improved installation guidance.
-- Corrected packaged Help Center screenshot loading, full-width header layout,
-  scrolling, and Back-button styling.
+- Redesigned desktop interface across all 11 workspaces.
+- Persistent navigation, shared menus and resizable panels.
+- Improved skeletal animation, editable artwork attachments and keyframe timeline.
+- Pixel selection movement, resizing, mirroring and layer transformations.
+- Improved project saving and unsaved-work protection.
+- Corrected export filenames and expanded world-road rotations.
+- Updated offline Help and user documentation.
 
-## Packaging
+## Verification
 
-- macOS Apple Silicon and Windows x64 packages are unchanged application
-  artifacts from application commit `d5059d6`.
-- Packages remain unsigned. Verify downloads with `SHA256SUMS.txt`.
+On both macOS Apple Silicon and Windows x64:
+- 419 automated tests passed; one conditional test was skipped.
+- All 11 workspaces passed packaged navigation checks at three window sizes.
+- Packaged functional audits passed.
 
-## Existing beta capabilities
+Godot loaded an exported world and Blender imported an exported model.
+Owner-tested skeletal animation playback and project persistence passed.
 
-- Offline sprite, animation, world, asset-library and native 3D workflows.
-- macOS Apple Silicon and Windows x64 packages.
-- Native project persistence and transparent artwork export.
-- Static GLB geometry/material export; native vertex-animation export is not
-  supported.
+## Known beta limitations
 
-Packages are unsigned. Installation guidance and known limitations are in
-`README.md` and `KNOWN-ISSUES.md`.
+- Both installers are unsigned.
+- Fresh clean-machine installation has not been independently verified.
+- Some workspace commands and keyboard shortcuts remain untested.
+- The Animator retains some older internal controls.
+- Workspaces use individual project files, not one combined project.
+- Back up important native `.bmsproj` projects.
+
+This is proprietary software offered under `BETA-LICENSE.md`.

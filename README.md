@@ -5,7 +5,7 @@ characters, vehicles, worlds, interfaces and 3D assets.
 
 ## Public Beta
 
-The recommended limited prerelease is [`v1.0.0-beta.2`](../../releases/tag/v1.0.0-beta.2). It includes the corrected searchable offline Help Center and step-by-step user guide. Beta.1 remains available for comparison.
+The recommended public beta is [`v1.0.0-beta.3`](../../releases/tag/v1.0.0-beta.3). It includes a redesigned desktop interface, improved pixel editing, skeletal animation and project saving. Earlier betas remain available.
 
 Supported platforms:
 - Windows x64
@@ -24,7 +24,7 @@ Bright Sprite Studio is proprietary software.
 This repository contains public release information,
 not the application's development source code.
 
-Verify downloads with `SHA256SUMS.txt` before launching. Automated native
+Verify Beta 3 downloads with `SHA256SUMS-beta3.txt` before launching. Automated native
 file-dialog tests use controlled fixtures; manual save/open testing remains
 required on each platform. Read the [Beta User Guide](USER_GUIDE.md) for
 workspace tutorials and the equivalent offline Help Center. See
@@ -32,10 +32,7 @@ workspace tutorials and the equivalent offline Help Center. See
 
 ## Installation
 
-Download the platform archive from GitHub Releases, unzip it and launch the
-application. Packages are unsigned; macOS and Windows may show a security
-warning. Supported platforms are macOS Apple Silicon (ARM64) and Windows x64.
-The internal application version is 0.1.0.
+Download the platform installer from GitHub Releases: the DMG for macOS Apple Silicon (ARM64), or the EXE for Windows x64. Both are unsigned, so operating-system security warnings may appear. The Beta 3 application version is `1.0.0-beta.3`.
 
 The beta is offline-first. Keep native `.bmsproj` sources alongside exported
 artwork and back up important projects. See the beta license proposal,

@@ -1,0 +1,2 @@
+390d001d9b913d3ae7e6cbc38b71046ab10edb48b2bb736838bc2004765f9d75  Bright-Sprite-Studio-1.0.0-beta.3-arm64.dmg
+604cdd8f74a86efd1568e5be2ec47f95a78529abc820c47681f789e21bdae582  Bright-Sprite-Studio-1.0.0-beta.3-x64-setup.exe
